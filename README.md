@@ -1,8 +1,8 @@
 ## Identitas
 
-Nama          : Andi Johan Saputra
-NIM           : 202515063
-Program Studi : D4 Teknologi Rekayasa Perangkat Lunak
+Nama          : Andi Johan Saputra <br>
+NIM           : 202515063 <br>
+Program Studi : D4 Teknologi Rekayasa Perangkat Lunak <br>
 
 # Portofolio Web Spring Boot & Pengujian HTTPie
 
