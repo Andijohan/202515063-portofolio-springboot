@@ -1,3 +1,9 @@
+## Identitas
+
+Nama          : Andi Johan Saputra
+NIM           : 202515063
+Program Studi : D4 Teknologi Rekayasa Perangkat Lunak
+
 # Portofolio Web Spring Boot & Pengujian HTTPie
 
 Aplikasi web portofolio pribadi berbasis **Spring Boot 4.2.0 (Java 21)** menggunakan **Thymeleaf** untuk tampilan HTML responsif dan **REST API** (JSON) dengan validasi input, yang diuji menggunakan **HTTPie**.
@@ -54,5 +60,4 @@ http GET :8080/api/projects/999
 http POST :8080/api/contact nama="" email="salah" pesan=""
 ```
 
-## Catatan Sumber & Bantuan
-Struktur awal proyek dihasilkan melalui [start.spring.io](https://start.spring.io/), dan penyusunan kode serta template antarmuka dibantu menggunakan asisten AI (Gemini) untuk kemudian disesuaikan dengan data pribadi mahasiswa.
+
